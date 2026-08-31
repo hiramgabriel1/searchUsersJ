@@ -6,7 +6,7 @@ public class Main {
 
         Scanner scanner = new Scanner(System.in);
 
-        System.out.println("Ingresa un nombre de usuario: ");
+        System.out.println("Type a github username: ");
         String username = scanner.nextLine(); // read all line of text
 
         var response = actions.findUsers(username);
